@@ -8,22 +8,22 @@
 To form an Agile development team and select
 a suitable mini-project for software development.
 
+
 ### 2. Team Formation
 
-The Agile team consists of students with
-different responsibilities who work together
-to complete the project.
+Our Agile development team consists of
+three students. Each member has a specific
+role and responsibility.
 
 | Sr. No. | Team Member | Role | Responsibility |
 |---|---|---|---|
 | 1 | Student 1 | Team Leader | Planning and coordination |
-| 2 | Student 2 | Frontend Developer | User interface development |
-| 3 | Student 3 | Backend Developer | Backend development |
-| 4 | Student 4 | Tester | Testing and bug reporting |
-| 5 | Student 5 | Documentation | Project documentation |
+| 2 | Student 2 | Frontend Developer | HTML, CSS and JavaScript |
+| 3 | Student 3 | Backend Developer | Python and MySQL |
 
-Note: Replace the sample names with actual
-team member names.
+All team members work together to complete
+the project using Agile methodology.
+
 
 ### 3. Project Selection
 
