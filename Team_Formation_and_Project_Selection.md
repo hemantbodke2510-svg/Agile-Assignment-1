@@ -74,3 +74,58 @@ The Agile team and mini-project domain
 have been identified. The project will
 follow Agile principles such as teamwork,
 collaboration and continuous improvement.
+
+
+
+---
+
+## 3. Mini-Project Selection
+
+### Project Title
+Student Activity Management System
+
+### Project Domain
+Web Application
+
+### Project Description
+
+The Student Activity Management System is a
+web-based application developed to manage
+college cultural activities, sports events
+and student participation.
+
+Students can view upcoming events and register
+for activities. Administrators can manage
+events and monitor student registrations.
+
+### Main Features
+
+1. Student Registration and Login.
+2. Student Dashboard.
+3. View Upcoming Events.
+4. Register for Events.
+5. Admin Login.
+6. Manage College Events.
+7. View Student Participation.
+
+### Tools and Technologies
+
+- Frontend: HTML, CSS, JavaScript
+- Backend: Python
+- Database: MySQL
+- Version Control: Git and GitHub
+- Documentation: Markdown
+
+### Expected Outcome
+
+The project will provide a simple platform
+for managing college activities and student
+participation.
+
+### Conclusion
+
+The Student Activity Management System has
+been selected as our mini-project. The team
+will follow Agile methodology to develop
+the application through collaboration and
+continuous improvement.
