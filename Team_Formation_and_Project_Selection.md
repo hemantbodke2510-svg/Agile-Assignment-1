@@ -9,6 +9,7 @@ To form an Agile development team and select
 a suitable mini-project for software development.
 
 
+
 ### 2. Team Formation
 
 Our Agile development team consists of
@@ -17,12 +18,13 @@ role and responsibility.
 
 | Sr. No. | Team Member | Role | Responsibility |
 |---|---|---|---|
-| 1 | Student 1 | Team Leader | Planning and coordination |
-| 2 | Student 2 | Frontend Developer | HTML, CSS and JavaScript |
-| 3 | Student 3 | Backend Developer | Python and MySQL |
+| 1 | Hemant | Team Leader | Planning and coordination |
+| 2 | Pratik | Frontend Developer | HTML, CSS and JavaScript |
+| 3 | Dipak | Backend Developer | Python and MySQL |
 
 All team members work together to complete
 the project using Agile methodology.
+
 
 
 ### 3. Project Selection
